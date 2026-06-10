@@ -11,31 +11,6 @@
 7. 绘制准确率/损失曲线、混淆矩阵及测试集预测图片。
 8. 保存 Keras 与 TensorFlow Lite 模型。
 
-## 项目结构
-
-```text
-软件实践5_2/
-├── .venv/                       # 独立 Python 虚拟环境
-├── data/
-│   ├── archives/                # PDF 指定的两个压缩包
-│   ├── rps/                     # 训练集
-│   └── rps-test-set/            # 测试集
-├── models/
-│   ├── labels.txt
-│   ├── rps_classifier.keras
-│   └── rps_classifier.tflite
-├── outputs/
-│   ├── dataset_samples.png
-│   ├── training_curves.png
-│   ├── confusion_matrix.png
-│   ├── prediction_samples.png
-│   ├── model_summary.txt
-│   └── experiment_results.json
-├── src/train_rps.py
-├── requirements.txt
-└── run.sh
-```
-
 ## 运行
 
 ```bash
